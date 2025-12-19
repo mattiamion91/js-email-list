@@ -23,7 +23,7 @@ function axiosCall() {
             //codice da eseguire in caso di successo
             const result = response.data;
             // facciamo output in page
-            liOutput.innerHTML += `<li>${result.response}</li>`;
+            liOutput.innerHTML += `<li class="list-group-item">${result.response}</li>`;
             console.log(response, result);
         })
 
